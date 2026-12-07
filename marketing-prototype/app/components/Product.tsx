@@ -27,7 +27,7 @@ export function KitBox({ className = '' }: { className?: string }) {
         <rect x="40" y="92" width="290" height="188" fill="url(#kb-front)" />
         <rect x="40" y="200" width="290" height="38" fill="#111113" />
         <path d="M330 200 L380 160 L380 198 L330 238 Z" fill="#000" />
-        <circle cx="66" cy="124" r="5" fill="#e5322d" />
+        <circle cx="66" cy="124" r="5" fill="#cf9c24" />
         <text x="80" y="129" fontFamily="var(--font-sans), sans-serif" fontSize="13" fontWeight="600" letterSpacing="3" fill="#111113">FRIGO FLOW</text>
         <text x="62" y="172" fontFamily="var(--font-serif), serif" fontSize="30" fill="#111113">Diagnostic Kit</text>
         <text x="62" y="224" fontFamily="var(--font-mono), monospace" fontSize="9.5" letterSpacing="1.4" fill="#f2f2f2">CLINIC-ISSUED · SAMPLE COLLECTION</text>
@@ -46,9 +46,9 @@ export function Device({ className = '' }: { className?: string }) {
           <stop offset="1" stopColor="#c9c9c5" />
         </radialGradient>
         <radialGradient id="dv-button" cx=".38" cy=".32" r=".75">
-          <stop offset="0" stopColor="#ff5a52" />
-          <stop offset=".65" stopColor="#d9261f" />
-          <stop offset="1" stopColor="#a5150f" />
+          <stop offset="0" stopColor="#debc6a" />
+          <stop offset=".65" stopColor="#cf9c24" />
+          <stop offset="1" stopColor="#a17a1c" />
         </radialGradient>
         <linearGradient id="dv-tube" x1="0" y1="0" x2="1" y2="0">
           <stop offset="0" stopColor="#d9d9d6" stopOpacity=".9" />

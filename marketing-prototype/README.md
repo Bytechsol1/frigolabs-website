@@ -28,7 +28,7 @@ From the repository root (or from `marketing-prototype/`):
 | `app/globals.css` | Design tokens and all site styles; breakpoints 1199px (tablet) and 767px (mobile) |
 | `config.ts` | Login, legal and site URLs, read from environment variables |
 
-Visual style: black, white and a touch of red (`--red`), Geist + Instrument Serif + Geist Mono, modelled on the Rythm Health reference the client supplied.
+Visual style: black, white and a touch of gold (`--gold`, #CF9C24, taken from the logo), Geist + Instrument Serif + Geist Mono, modelled on the Rythm Health reference the client supplied.
 
 The product mockups scale with their container using CSS container units (`cqi`), so they stay sharp at every width.
 

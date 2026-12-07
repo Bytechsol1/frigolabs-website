@@ -1,5 +1,5 @@
 import { Icon, type IconName } from './Icon';
-import { LogoMark } from './Logo';
+import { Logo } from './Logo';
 
 // Product previews styled after the real Frigo Flow web app (top navigation bar).
 // All names and values below are fictional sample data. No real clinic or patient information.
@@ -12,13 +12,7 @@ function Pill({ status }: { status: Status }) {
 }
 
 function MiniLogo() {
-  return (
-    <span className="m-logo">
-      <LogoMark className="m-logo__mark" />
-      <span className="m-logo__divider" />
-      <span><b>FRIGO</b> FLOW</span>
-    </span>
-  );
+  return <Logo className="m-logo" />;
 }
 
 export type ClinicBrand = { name: string; icon: IconName };
