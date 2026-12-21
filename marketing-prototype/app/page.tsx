@@ -8,8 +8,7 @@ import { Logo } from './components/Logo';
 import { BrandStudio } from './components/BrandStudio';
 import { ClinicShowcase } from './components/ClinicShowcase';
 import { PartnerTestimonials } from './components/PartnerTestimonials';
-import { HeroSpotlight } from './components/HeroSpotlight';
-import { Device, HeroStage, KitBox } from './components/Product';
+import { Device, HeroStage } from './components/Product';
 import { Reveal } from './components/Reveal';
 
 const steps: [string, string, ReactNode][] = [
@@ -27,7 +26,6 @@ const steps: [string, string, ReactNode][] = [
   )],
   ['Initiate Testing', 'Coordinate the diagnostic request through our partner network.', (
     <div className="vg vg--kit">
-      <KitBox className="vg-kit" />
       <Device className="vg-device" />
     </div>
   )],
@@ -82,7 +80,6 @@ export default function Home() {
       <main id="main">
         {/* Hero */}
         <section className="hero" id="top">
-          <HeroSpotlight target="top" />
           <div className="hero__grid-bg" aria-hidden="true" />
           <div className="wrap wrap--wide hero__inner">
             <div className="hero__copy" data-reveal>

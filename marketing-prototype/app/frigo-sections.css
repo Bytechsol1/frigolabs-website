@@ -6,7 +6,7 @@
    ========================================================================== */
 @font-face{font-family:Inter;src:url('/fonts/inter-latin.woff2') format('woff2');font-style:normal;font-weight:100 900;font-display:swap}
 
-.ff-src{--black:#0a0a0a;--ink:#171717;--muted:#646464;--gold:#cf9c24;--line:#e5e5e5;--soft:#f5f5f5;--white:#ffffff;--radius:3px;--space-section:clamp(76px,7.5vw,112px);--ease:cubic-bezier(.2,.65,.3,1);--font:Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+.ff-src{--black:#001f1a;--ink:#002b24;--muted:#646464;--gold:#cf9c24;--line:#e5e5e5;--soft:#f5f5f5;--white:#ffffff;--radius:3px;--space-section:clamp(76px,7.5vw,112px);--ease:cubic-bezier(.2,.65,.3,1);--font:Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
   font-family:var(--font);font-size:16px;line-height:1.6;color:var(--ink);-webkit-font-smoothing:antialiased}
 :where(.ff-src) :is(figure,h2,h3,p,ul,ol){margin:0}
 :where(.ff-src) :is(h2,h3){font-weight:550;line-height:1.1;letter-spacing:-.045em;text-wrap:balance}
@@ -99,12 +99,12 @@
 .signature-controls{grid-template-columns:76px minmax(0,1fr) 218px}
 .signature-arrows{display:flex;align-items:center;gap:8px;padding:0;background:transparent;border:0;box-shadow:none}
 .signature-arrows button{position:relative;display:flex;justify-content:center;align-items:center;width:48px;height:50px;flex:0 0 48px;border:1px solid #d3d3d3;border-radius:7px;background:#fff;color:#282828;cursor:pointer;transition:background .25s,color .25s,border-color .25s,box-shadow .25s}
-.signature-arrows .signature-autoplay{background:var(--gold);color:#171717;border-color:var(--gold);font-size:11px;letter-spacing:1px;box-shadow:0 5px 12px #cf9c2426}
+.signature-arrows .signature-autoplay{background:var(--gold);color:#002b24;border-color:var(--gold);font-size:11px;letter-spacing:1px;box-shadow:0 5px 12px #cf9c2426}
 .signature-arrows .signature-autoplay:hover:not(:disabled){background:var(--gold-deep);border-color:var(--gold-deep);box-shadow:0 7px 18px #cf9c2440}
 .signature-arrows .signature-autoplay[aria-pressed=true]{background:#fff;color:var(--gold-ink);border-color:var(--gold);box-shadow:none}
 .signature-arrows [data-slide-direction="-1"]{background:transparent;border-color:#ccc}
 .signature-arrows [data-slide-direction="-1"]:hover:not(:disabled){background:#fff;border-color:#888;color:#111}
-.signature-arrows button[data-slide-direction="1"]{flex-basis:104px;width:104px;gap:18px;background:#191919;color:#fff;border-color:#191919;box-shadow:0 5px 12px #0000000b}
+.signature-arrows button[data-slide-direction="1"]{flex-basis:104px;width:104px;gap:18px;background:#00392f;color:#fff;border-color:#00392f;box-shadow:0 5px 12px #0000000b}
 .signature-arrows button[data-slide-direction="1"]::before{content:"Next";font-size:12px;font-weight:500;letter-spacing:.01em}
 .signature-arrows button[data-slide-direction="1"]:hover:not(:disabled){background:#333;border-color:#333;box-shadow:0 7px 18px #00000017}
 .signature-arrows .icon{width:18px;height:18px;transition:transform .25s}
@@ -230,8 +230,8 @@
 
 /* Text-led benefit rows and a clear gold partnership CTA. */
 #for-clinics .benefits li{display:block;padding:23px 0}
-#for-clinics .clinic-demo-link{display:inline-flex;align-items:center;justify-content:space-between;gap:28px;min-height:50px;padding:14px 20px;margin-top:22px;background:var(--gold);border:1px solid var(--gold);border-radius:5px;color:#171717;font-size:13px;font-weight:550;line-height:1.4;transition:background .2s,border-color .2s}
-#for-clinics .clinic-demo-link .icon{color:#171717;width:18px;height:18px}
+#for-clinics .clinic-demo-link{display:inline-flex;align-items:center;justify-content:space-between;gap:28px;min-height:50px;padding:14px 20px;margin-top:22px;background:var(--gold);border:1px solid var(--gold);border-radius:5px;color:#002b24;font-size:13px;font-weight:550;line-height:1.4;transition:background .2s,border-color .2s}
+#for-clinics .clinic-demo-link .icon{color:#002b24;width:18px;height:18px}
 #for-clinics .clinic-demo-link:hover{background:var(--gold-deep);border-color:var(--gold-deep)}
 #for-clinics .clinic-demo-link:focus-visible{outline:2px solid white;outline-offset:4px}
 
