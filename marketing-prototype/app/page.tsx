@@ -84,10 +84,6 @@ export default function Home() {
           <div className="wrap wrap--wide hero__inner">
             <div className="hero__copy" data-reveal>
               <h1>From Patient Enrollment to Lab Results. <em>One Connected Workflow.</em></h1>
-              <div className="hero__actions">
-                <a href="#demo" className="btn btn--white btn--lg">Request a Demo <Icon name="arrow" /></a>
-                <a href="#how-it-works" className="btn btn--ghost btn--lg"><Icon name="play" />Explore the Workflow</a>
-              </div>
             </div>
             <div className="hero__visual" data-reveal><HeroStage /></div>
           </div>
