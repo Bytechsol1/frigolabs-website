@@ -6,6 +6,6 @@ const LOGO_HEIGHT = 155;
 
 /** tone="dark" is the original logo, for light backgrounds; tone="light" is for dark backgrounds. */
 export function Logo({ tone = 'dark', className = '' }: { tone?: 'dark' | 'light'; className?: string }) {
-  const src = tone === 'light' ? '/brand/frigo-flow-logo-on-dark.png' : '/brand/frigo-flow-logo-on-light.png';
+  const src = tone === 'light' ? '/brand/frigo-flow-logo-white.png' : '/brand/frigo-flow-logo-on-light.png';
   return <img className={`logo ${className}`.trim()} src={src} alt="Frigo Flow" width={LOGO_WIDTH} height={LOGO_HEIGHT} />;
 }
